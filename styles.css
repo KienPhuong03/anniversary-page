@@ -127,9 +127,7 @@ h1 {
   color: var(--primary-dark);
 
   font-family:
-    "Brush Script MT",
-    "Segoe Script",
-    cursive;
+    "Inter", sans-serif;
 
   font-size: clamp(3rem, 9vw, 6.8rem);
   font-weight: 500;
