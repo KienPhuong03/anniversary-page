@@ -140,9 +140,7 @@ h1 {
   color: var(--primary);
 
   font-family:
-    "Brush Script MT",
-    "Segoe Script",
-    cursive;
+    "Inter", sans-serif;
 
   font-size: clamp(2rem, 6vw, 3.7rem);
   line-height: 1.15;
@@ -264,9 +262,7 @@ h1 {
   color: var(--primary-dark);
 
   font-family:
-    "Brush Script MT",
-    "Segoe Script",
-    cursive;
+    "Inter", sans-serif;
 
   font-size: clamp(1.8rem, 5vw, 2.7rem);
   font-weight: 500;
@@ -348,9 +344,7 @@ h1 {
   color: var(--primary-dark);
 
   font-family:
-    "Brush Script MT",
-    "Segoe Script",
-    cursive;
+    "Inter", sans-serif;
 
   font-size: 1.65rem;
   line-height: 1.3;
@@ -378,9 +372,7 @@ h1 {
   color: var(--muted);
 
   font-family:
-    "Brush Script MT",
-    "Segoe Script",
-    cursive;
+    "Inter", sans-serif;
 
   font-size: 1.5rem;
   line-height: 1.5;
